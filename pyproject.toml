@@ -1,0 +1,21 @@
+[project]
+name = "trail-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "authlib>=1.6.1",
+    "cockroachdb>=0.3.5",
+    "fastapi>=0.116.1",
+    "google-cloud-storage>=3.2.0",
+    "httpx>=0.28.1",
+    "manim>=0.19.0",
+    "openai>=1.98.0",
+    "psycopg2-binary>=2.9.10",
+    "python-dotenv>=1.1.1",
+    "python-jose[cryptography]>=3.5.0",
+    "requests>=2.32.4",
+    "sqlalchemy<2.0",
+    "uuid>=1.30",
+]
